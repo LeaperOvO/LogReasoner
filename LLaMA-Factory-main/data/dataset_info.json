@@ -1,0 +1,72 @@
+{
+  "reason_40": {
+    "file_name": "reason_enhance/all_solutions_sft_40.json"
+  },
+
+  "reason_guidelines":{
+    "file_name": "reason_enhance/all_thought_instruction_400.json"
+  },
+  "reason_self_solutions1":{
+    "file_name": "reason_enhance/failure_solutions_sft.json"
+  },
+  "reason_self_solutions2":{
+    "file_name": "reason_enhance/ad_solutions_sft.json"
+  },
+  "reason_self_solutions3":{
+    "file_name": "reason_enhance/rca_solutions_sft.json"
+  },
+  "reason_self_solutions4":{
+    "file_name": "reason_enhance/ldsm_solutions_sft.json"
+  },
+  "reason_cot":{
+    "file_name": "reason_enhance/all_cot_instruction.json"
+  },
+  "reason_ft":{
+    "file_name": "reason_enhance/all_ft_instructions.json"
+  },
+  "reason_self_cot":{
+    "file_name": "llama_self_cot.json"
+  },
+
+
+  "reason_dpo_ad":{
+    "file_name": "reason_enhance/dpo_ad.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "reason_dpo_ldsm":{
+    "file_name": "reason_enhance/dpo_ldsm.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "reason_dpo_failure":{
+    "file_name": "reason_enhance/dpo_failure.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "reason_dpo_rca":{
+    "file_name": "reason_enhance/dpo_rca.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  }
+}

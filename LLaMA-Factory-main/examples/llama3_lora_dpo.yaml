@@ -1,0 +1,49 @@
+### model
+model_name_or_path: llama_models/llama3-8b-instruct
+
+### method
+stage: dpo
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 8
+pref_beta: 0.1
+pref_loss: sigmoid 
+
+### dataset
+dataset:  reason_dpo_rca, reason_dpo_failure
+template: llama3
+# template: qwen
+cutoff_len: 2048
+max_samples: 100000
+overwrite_cache: true
+preprocessing_num_workers: 16
+# dataloader_num_workers: 4
+
+### output
+# output_dir: saves/reason/lora/qwen7b-dpo
+output_dir: saves/reason/lora/llama-onlydpo
+logging_steps: 10
+save_steps: 50000
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+
+### train
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-6
+num_train_epochs: 5.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+ddp_find_unused_parameters: false  # 根据警告添加，LoRA 在 DDP 训练中需要设置为 false
+resume_from_checkpoint: null
+
+### eval
+val_size: 0.005
+# val_size: 0.1
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 40000

@@ -1,0 +1,9 @@
+transformers
+numpy
+torch
+huggingface-hub
+tokenizers
+scikit-learn
+tqdm
+requests
+vllm
